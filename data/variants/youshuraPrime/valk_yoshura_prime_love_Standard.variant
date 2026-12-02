@@ -12,6 +12,7 @@
         "ballistic_rangefinder"
     ],
     "permaMods": [],
+    "tags": ["always_recoverable"],
     "sMods": [],
     "variantId": "valk_yoshura_prime_love_Standard",
     "weaponGroups": [
