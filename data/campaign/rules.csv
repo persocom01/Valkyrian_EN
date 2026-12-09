@@ -106,7 +106,7 @@ $valkft_type == 1
 $vft_fhc == 3",,"""I loath her."" The comms fall silent as the flagship shakes violently. You look over the bridge, where someone is shouting ""We are under attack! We are under attack!""",cutCommLink:Cut the comm link,,
 vft_findHeNormal,DialogOptionSelected,"$option == vft_he_continue
 $valkft_type == 2
-$vft_fhc == 3",,"""From the moment we abandoned the organization, we had nothing more to do with each other."" There comes a buzz, and the comms falls dead.",cutCommLink:Cut the comm link,,
+$vft_fhc == 3",,"""From the moment I abandoned the organization, we had nothing more to do with each other."" There comes a buzz, and the comms falls dead.",cutCommLink:Cut the comm link,,
 ,,,,,,,
 relLevelCooperativeVALK,RelationshipLevelDesc,"$faction.rel == COOPERATIVE
 $faction.id == valkyrian",FireAll RelLevelMoreDescription,"By royal decree, you have been given equal status as a Shield of the Queen, an honor seldom granted to an outsider. A ceremonial lance, which by law only a woman may bear in battle, hangs in your name in the halls of Enigma I. A woman so honored is treated as a sister of the royal houses; a man, as proof that exceptions exist. Patrols and port authorities wave you through, and you are given much leeway and may receive trade concessions. Even capital ships and the Royal Fleet's most closely guarded weapons may be offered to you.",,,
