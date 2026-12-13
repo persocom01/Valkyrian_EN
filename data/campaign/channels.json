@@ -19,14 +19,14 @@
 		"shortType":"Info",
 	},
 	"valk_internal":{
-		"name":"Valkyrian Assesment Agency",
+		"name":"Valkyrian Assessment Agency",
 		"logo":"graphics/icons/intel/valk_intel.png",
 		"icon":"graphics/icons/intel/valk_intel.png",
 		"image":"graphics/factions/valk_flag.png",
 		"sound":"ui_channel_comm_secure",
 		"faction":"valkyrian",
 		"type":"Situation assessment",
-		"shortType":"Assesment",
+		"shortType":"Assessment",
 	},
 }
 
