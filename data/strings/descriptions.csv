@@ -22,14 +22,14 @@ valk_yoshura,SHIP,"A giant battleship embodying the pinnacle of Valkyrian techno
 
 The decision to develop the Yoshura stemmed from a strategic initiative to modernize the Valkyrian fleet, as most of their super battleships were aging and falling behind contemporary naval standards. Several battleship designs were proposed, but eventually, the retired Yoshura-class was selected as the foundation for a next-generation battleship. She surpasses all modern battleships owned by the Navy in size and power, while offering living conditions akin to a luxury cruise liner.
 
-Yoshura's features an enlarged hull housing a hyperspace engine common on all Valkyrian super battleships, a heavily modified Vatican Mk.II engine module, an advanced bridge, a radar system, a wide variety of damping structures, fire control systems, omni-directional ECM, and an advanced AI. Her armor is 8-10 meters thick, with critical areas fortified to 14 meters. Modernized shield generators protect the ship from danger, and finally, a powerful energy reactor was installed to power this behemoth.
+Yoshura features an enlarged hull housing a hyperspace engine common on all Valkyrian super battleships, a heavily modified Vatican Mk.II engine module, an advanced bridge, a radar system, a wide variety of damping structures, fire control systems, omni-directional ECM, and an advanced AI. Her armor is 8-10 meters thick, with critical areas fortified to 14 meters. Modernized shield generators protect the ship from danger, and finally, a powerful energy reactor was installed to power this behemoth.
 The ship was also deliberately designed to be first-class in luxury, making service aboard her most comfortable. Upon completion, she replaced her aging predecessor super battleships to become the new pride of the Valkyrian Navy, recognized and loved by her crew as the most resilient battleship ever built. Capable of withstanding incoming fire of all calibers, even torpedoes, Yoshura was considered to be the most powerful warship in the sector, and rival fleets considered sinking her near impossible. Some of her later variants continued to use the name ""Yoshura"".
 
 All known ships of this class:
 
-VKS Valensia:
-Valensia was the first of the Yoshura family of ships to be built and commissioned. She was also the largest. When she emerged from her orbital dock, she dwarfed all other ships built up to that point. Nearly a kilometer long and three hundred meters wide, she made capital ships of the day look like regular escorts. She served the Navy for twelve years until the Battle of Heaven's Gate.
-Victorious in numerous battles, she epelled countless assaults and earned multiple honors.
+VKS Valencia:
+Valencia was the first of the Yoshura family of ships to be built and commissioned. She was also the largest. When she emerged from her orbital dock, she dwarfed all other ships built up to that point. Nearly a kilometer long and three hundred meters wide, she made capital ships of the day look like regular escorts. She served the Navy for twelve years until the Battle of Heaven's Gate.
+Victorious in numerous battles, she repelled countless assaults and earned multiple honors.
 Valencia sank countless battlecruisers and cruisers in that great battle to defend the gate. After the battle, having sustained severe damage and deemed irreparable on-site, she was temporarily decommissioned and towed back to her homeworld, and since then, she has remained in Archon's dockyard, undergoing gradual repairs and upgrades.
 
 VKS Templar:
@@ -40,7 +40,7 @@ VKS Exile:
 Exile was the second Yoshura variant launched six years after Valencia. Her service was tragically short, as during a deep space engagement behind enemy lines, as she suffered intense fire from a phase bomber on her starboard side, followed by a nuclear warhead hit to her reactor. Her wreckage was eventually salvaged and quickly used to produce other battleships of the same class.
 
 VKS Saya:
-Saya was the newest ship of this class to enter service. Built after many improvements and modifications based on data provided by her sisters from years of combat, especially Valensia. She serves under the command of Valkyrian Admiral Cassandra Everflame even today.",,,,
+Saya was the newest ship of this class to enter service. Built after many improvements and modifications based on data provided by her sisters from years of combat, especially Valencia. She serves under the command of Valkyrian Admiral Cassandra Everflame even today.",,,,
 valk_yoshura_prime,SHIP,"Remodeled from a prototype of one of the Yoshura-class giant battleships revisions, this vessel could be the most powerful iteration of the Yoshura, massive enough to be designated a dreadnought. Further details remain uncertain.",,,,
 valk_yoshura_VI,SHIP,"The sixth iteration of the Yoshura, this ship has been significantly miniaturized and redesigned as a carrier. Using denser armor materials and more advanced sensor arrays, she can safely and efficiently overclock the performance of her fighter complement. She also uses high-precision radar to aid her fighters' pathfinding calculation AI.
 Yoshura Mk.VI often served as a wingman to the Vatican Mk.I in large carrier fleets, and is considered to be one of the most successful Yoshura variants, having achieved great success in engagements against the ""invaders"".",,,,
@@ -96,7 +96,7 @@ valk_inquisitor,SHIP,"Developed alongside the Jenova, this heavy frigate packs s
 
 However, the design comes with its quirks, as while the main guns are exceptionally strong, they can only be fired a few times before the ship must retreat to vent flux. Many of her gun mounts are fitted with point defense weapons, an unusual choice that significantly enhances this heavy frigate's survivability.",,,,
 valk_longinus,SHIP,A reliable weapons platform that balances offensive and defensive capabilities. She relies on long range fire to outperform older designs such as the Hound and the Lasher. This makes her a favorite among new pilots.,,,,
-valk_yuusha_II,SHIP,"This design was so successful that they only needed some fine tuning. With the addition of a second gun mount and more powerful engines, it is a overall a very troublesome opponent.",,,,
+valk_yuusha_II,SHIP,"This design was so successful that they only needed some fine tuning. With the addition of a second gun mount and more powerful engines, it is an overall very troublesome opponent.",,,,
 valk_yuusha,SHIP,"The smallest member of the Valkyrian frigate family. With speed enough to induce nausea and headaches, along with great scouting abilities and considerable endurance and firepower, it is an improved version of the Hound.",,,,
 valk_tesladora,SHIP,"Usually deployed on missions to protect space stations or key targets, some also follow fleets into battle. Her exceptionally strong armor and powerful shields allow her to calmly intimidate her peers.",,,,
 valk_jenova,SHIP,"Due to the Valkyrie's lack of dedicated electronic warfare platforms, Valkyrian engineers collaborated to create this superb ship, the ""Jenova"".
